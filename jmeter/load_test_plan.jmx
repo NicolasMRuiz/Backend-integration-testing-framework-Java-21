@@ -1,0 +1,6 @@
+
+<jmeterTestPlan>
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="Load Test Plan"/>
+  </hashTree>
+</jmeterTestPlan>
